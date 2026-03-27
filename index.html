@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d0608" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Robiya — Chapter 19 ✨</title>
+  <meta name="description" content="Happy Birthday, Robiya! Chapter 19 begins today." />
+  <!-- DNS prefetch for Google Fonts -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Preload the display subset of Playfair for faster hero render -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient particles canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Petal shower -->
+  <div id="petals" aria-hidden="true"></div>
+
+  <!-- Main wrapper -->
+  <main class="page">
+
+    <!-- Hero section -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <p class="hero__date">March 27 · 2026</p>
+        <h1 class="hero__name">Robiya</h1>
+        <p class="hero__age">
+          <span class="hero__age-label">Chapter</span>
+          <span class="hero__age-num">19</span>
+        </p>
+        <div class="hero__divider">
+          <span class="divider-line"></span>
+          <span class="divider-rose">✦</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="hero__tagline">Today, the world is a little more beautiful.</p>
+      </div>
+
+      <div class="scroll-hint" id="scroll-hint" aria-label="Scroll down">
+        <div class="scroll-hint__dot"></div>
+      </div>
+    </section>
+
+    <!-- Message section -->
+    <section class="message" id="message">
+      <div class="message__card">
+        <div class="message__ornament top">❧</div>
+        <p class="message__text">
+          <span class="greeting">Robiya,</span>
+          <span class="dropcap">A</span>s you saw earlier, I don't know how to write postcards, so I'll write what I have. We start with "Wow, how are you" or something like that. The answer is not always clear, but may it always be great.<br /><br />
+          I've been living in this fucking world for 19 years, so it's all shit, and I've already tasted the joy.<br /><br />
+          Further more. There will be more fucking moments. And also more pleasant moments. And that there would always be more such moments than all the other moments in life.<br /><br />
+          Sometimes you will lose the meaning of why you live, in such moments, read this text again. If you don't need yourself, then others need you, especially me, always, so live for others if you don't want to live for yourself.<br /><br />
+          Happy birthday, everything is better and the worst is yet to come, take care of yourself. Congratulations to you)
+        </p>
+        <div class="message__ornament bottom">❧</div>
+      </div>
+    </section>
+
+    <!-- Closing section -->
+    <section class="closing" id="closing">
+      <div class="closing__inner">
+        <div class="closing__rose" id="closing-rose">
+          <canvas id="rose-canvas" width="200" height="200" aria-label="Blooming rose"></canvas>
+        </div>
+        <p class="closing__line">With love and warmth—</p>
+        <p class="closing__line closing__line--italic">always for you.</p>
+        <div class="closing__confetti-trigger">
+          <button id="btn-celebrate" class="celebrate-btn" aria-label="Celebrate">
+            love u <span class="btn-icon">✦</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
